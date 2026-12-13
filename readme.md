@@ -107,6 +107,10 @@ errors. Decimal text accepts at most 10,000 bytes and exponent magnitude 10,000
 to bound allocations. JavaScript-specific invalid option types have no Rust
 equivalent. CLI exact decimal parsing intentionally avoids float rounding.
 
+## Share a code example
+
+Use [Frostshot](https://github.com/Mohamedajab/frostshot) to turn a pretty-ms-rs snippet into a PNG, SVG or WebP image, with syntax highlighting and a bundled font. [See the example](https://github.com/Mohamedajab/frostshot/tree/main/examples).
+
 ## Develop
 
 ```sh
