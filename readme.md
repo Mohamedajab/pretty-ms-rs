@@ -24,13 +24,13 @@ runtime is needed. Includes 5,915 saved compatibility cases plus parser and CLI 
 With a stable Rust toolchain:
 
 ```sh
-cargo install --git https://github.com/Mohamedajab/pretty-ms-rs --tag v0.1.0 --locked
+cargo install pretty-ms-rs --locked
 ```
 
 Prebuilt binaries for Linux, macOS, and Windows are built by the
 [release workflow](https://github.com/Mohamedajab/pretty-ms-rs/actions/workflows/release.yml)
 and attached to [releases](https://github.com/Mohamedajab/pretty-ms-rs/releases).
-The Git installation above is pinned to the v0.1.0 release.
+[Published crate](https://crates.io/crates/pretty-ms-rs) · [API documentation](https://docs.rs/pretty-ms-rs).
 
 ## CLI
 
@@ -52,7 +52,7 @@ Errors go to stderr and return exit code 2. Successful output is one line.
 ## Library
 
 ```sh
-cargo add pretty-ms-rs --git https://github.com/Mohamedajab/pretty-ms-rs --tag v0.1.0
+cargo add pretty-ms-rs
 ```
 
 ```rust
