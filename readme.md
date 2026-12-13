@@ -30,7 +30,7 @@ cargo install --git https://github.com/Mohamedajab/pretty-ms-rs --tag v0.1.0 --l
 Prebuilt binaries for Linux, macOS, and Windows are built by the
 [release workflow](https://github.com/Mohamedajab/pretty-ms-rs/actions/workflows/release.yml)
 and attached to [releases](https://github.com/Mohamedajab/pretty-ms-rs/releases).
-Install from Git; this package has not been published to crates.io.
+The Git installation above is pinned to the v0.1.0 release.
 
 ## CLI
 
@@ -124,3 +124,4 @@ exercise exact parsing, `Duration::MAX`, CLI output, and invalid input.
 ## License
 
 [MIT](license).
+
