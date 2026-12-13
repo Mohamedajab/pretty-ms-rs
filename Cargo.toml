@@ -1,0 +1,30 @@
+[package]
+name = "pretty-ms-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Human-readable durations with exact decimal arithmetic, from years to nanoseconds"
+license = "MIT"
+repository = "https://github.com/Mohamedajab/pretty-ms-rs"
+readme = "readme.md"
+keywords = ["duration", "humanize", "milliseconds", "cli", "time"]
+categories = ["date-and-time", "command-line-utilities", "value-formatting"]
+include = ["src/**", "Cargo.toml", "Cargo.lock", "readme.md", "license"]
+
+[lib]
+name = "pretty_ms"
+
+[[bin]]
+name = "pretty-ms"
+path = "src/main.rs"
+
+[dependencies]
+num-bigint = "0.4"
+num-traits = "0.2"
+
+[dev-dependencies]
+serde_json = { version = "1", features = ["float_roundtrip"] }
+
+[profile.release]
+lto = true
+strip = true
+codegen-units = 1
