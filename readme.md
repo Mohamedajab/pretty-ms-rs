@@ -3,7 +3,11 @@
 [![CI](https://github.com/Mohamedajab/pretty-ms-rs/actions/workflows/main.yml/badge.svg)](https://github.com/Mohamedajab/pretty-ms-rs/actions/workflows/main.yml)
 [![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](license)
 
-**Readable durations. Exact decimals. Rust library + CLI.**
+**Turn milliseconds into time people can read.**
+
+A Rust library and command-line tool for formatting elapsed time in logs,
+timers, build output, and dashboards. Show a short duration, a digital clock,
+or a precise breakdown down to nanoseconds.
 
 ```text
 1337000000 ms  →  15d 11h 23m 20s
@@ -11,7 +15,6 @@
 100.400080 ms →  100ms 400µs 80ns
 ```
 
-For logs, build timings, dashboards, progress indicators, and terminal tools.
 All 13 formatting options are available in Rust. Formatting uses integer
 arithmetic with `num-bigint` and `num-traits`. No network access or JavaScript
 runtime is needed. Includes 5,915 saved compatibility cases plus parser and CLI tests.
@@ -56,13 +59,12 @@ cargo add pretty-ms-rs --git https://github.com/Mohamedajab/pretty-ms-rs --tag v
 use pretty_ms::{format_duration, format_milliseconds, pretty_ms, Options};
 use std::time::Duration;
 
-assert_eq!(pretty_ms(1337.0, &Options::default())?, "1.3s");
+assert_eq!(pretty_ms(1337.0, &Options::default()).unwrap(), "1.3s");
 let clock = Options { colon_notation: true, ..Options::default() };
-assert_eq!(format_milliseconds("95500", &clock)?, "1:35.5");
+assert_eq!(format_milliseconds("95500", &clock).unwrap(), "1:35.5");
 let precise = Options { format_sub_milliseconds: true, ..Options::default() };
 assert_eq!(format_duration(Duration::new(1, 123_456_789), &precise),
            "1s 123ms 456µs 789ns");
-# Ok::<(), pretty_ms::InvalidMilliseconds>(())
 ```
 
 `format_milliseconds(&str, &Options)` preserves every decimal digit and supports

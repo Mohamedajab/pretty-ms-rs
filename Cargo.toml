@@ -2,7 +2,7 @@
 name = "pretty-ms-rs"
 version = "0.1.0"
 edition = "2021"
-description = "Human-readable durations with exact decimal arithmetic, from years to nanoseconds"
+description = "Turn milliseconds into readable time: a Rust library and CLI for logs, timers, and build output"
 license = "MIT"
 repository = "https://github.com/Mohamedajab/pretty-ms-rs"
 readme = "readme.md"
